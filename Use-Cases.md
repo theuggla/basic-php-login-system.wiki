@@ -36,7 +36,7 @@ A user has started a game. Ex. UC1
 3. The system puts an o on the square in the middle of the board
 4. Step 5 of main scenario
 
-# UC2 Quit game of TicTacToe
+# UC3 Quit game of TicTacToe
 
 ## Preconditions
 
