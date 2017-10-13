@@ -1,4 +1,4 @@
-[List of test cases currently not working herehere](https://github.com/theuggla/basic-php-login-system/wiki/Work-In-Progress-(test-cases-currently-not-working))
+[List of test cases currently not working here](https://github.com/theuggla/basic-php-login-system/wiki/Work-In-Progress-(test-cases-currently-not-working))
 
 ## Test case 1.1, Initial navigation
 
